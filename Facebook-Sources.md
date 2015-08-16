@@ -39,3 +39,12 @@ https://www.facebook.com/FestiFools/
 
 Skazat!  
 https://www.facebook.com/skazat
+
+Ann Arbor Roller Derby  
+https://www.facebook.com/A2DerbyDimes  
+
+The Penny Seats  
+https://www.facebook.com/pennyseats/  
+
+Shakespeare in the Arb  
+https://www.facebook.com/ShakespeareintheArb/
