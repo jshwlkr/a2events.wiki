@@ -47,16 +47,16 @@ The Penny Seats
 https://www.facebook.com/pennyseats/  
 
 Shakespeare in the Arb  
-https://www.facebook.com/ShakespeareintheArb/
+https://www.facebook.com/ShakespeareintheArb/  
 
-Literati Bookstore
-https://www.facebook.com/pages/Literati-Bookstore/131200837038169
+Literati Bookstore  
+https://www.facebook.com/pages/Literati-Bookstore/131200837038169  
 
-The Ravens Club
-https://www.facebook.com/theravensclub/
+The Ravens Club  
+https://www.facebook.com/theravensclub/  
 
-Bill's Beer Garden
-https://www.facebook.com/BillsBeerGarden/
+Bill's Beer Garden  
+https://www.facebook.com/BillsBeerGarden/  
 
-Nerd Nite Ann Arbor
-https://www.facebook.com/NerdNiteAnnArbor/
+Nerd Nite Ann Arbor  
+https://www.facebook.com/NerdNiteAnnArbor/  
