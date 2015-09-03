@@ -78,3 +78,9 @@ https://www.facebook.com/argusfarmstop/
 
 Wolverine State Brewing Co.  
 https://www.facebook.com/WolverineStateBrewingCo/  
+
+Melange Bistro  
+https://www.facebook.com/melangebistro/  
+
+Ann Arbor Poetry Slam  
+https://www.facebook.com/AnnArborPoetrySlam/  
