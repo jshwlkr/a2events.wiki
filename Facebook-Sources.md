@@ -1,44 +1,44 @@
 The Ark  
-https://www.facebook.com/TheArkAnnArbor/
+https://www.facebook.com/TheArkAnnArbor/  
 
 Blind Pig  
-https://www.facebook.com/BlindPigAnnArbor/
+https://www.facebook.com/BlindPigAnnArbor/  
 
 UMS  
-https://www.facebook.com/UMSNews/
+https://www.facebook.com/UMSNews/  
 
 AADL  
-https://www.facebook.com/aadl.org/
+https://www.facebook.com/aadl.org/  
 
 Sava's  
-https://www.facebook.com/savasannarbor/
+https://www.facebook.com/savasannarbor/  
 
 Zingerman's Roadhouse  
-https://www.facebook.com/ZingermansRoadhouse/
+https://www.facebook.com/ZingermansRoadhouse/  
 
 Arbor Brewing  
-https://www.facebook.com/arborbrewing/
+https://www.facebook.com/arborbrewing/  
 
 UMMA  
-https://www.facebook.com/ummamuseum/
+https://www.facebook.com/ummamuseum/  
 
 A2SF  
-https://www.facebook.com/AASummerFest/
+https://www.facebook.com/AASummerFest/  
 
 Jolly Pumpkin  
-https://www.facebook.com/JollyPumpkinA2/
+https://www.facebook.com/JollyPumpkinA2/  
 
 Sonic Lunch  
-https://www.facebook.com/soniclunch/
+https://www.facebook.com/soniclunch/  
 
 Vault of Midnight  
-https://www.facebook.com/pages/Vault-of-Midnight/17731380645
+https://www.facebook.com/pages/Vault-of-Midnight/17731380645  
 
 FestiFools  
-https://www.facebook.com/FestiFools/
+https://www.facebook.com/FestiFools/  
 
 Skazat!  
-https://www.facebook.com/skazat
+https://www.facebook.com/skazat  
 
 Ann Arbor Roller Derby  
 https://www.facebook.com/A2DerbyDimes  
@@ -60,3 +60,21 @@ https://www.facebook.com/BillsBeerGarden/
 
 Nerd Nite Ann Arbor  
 https://www.facebook.com/NerdNiteAnnArbor/  
+
+Lucky's Market  
+https://www.facebook.com/luckysannarbor/  
+
+Homegrown Festival  
+https://www.facebook.com/homegrownfestival/  
+
+The Last Word  
+https://www.facebook.com/thelastwordbar/  
+
+White Lotus Farms  
+https://www.facebook.com/WhiteLotusFarms/  
+
+Argus Farm Stop  
+https://www.facebook.com/argusfarmstop/  
+
+Wolverine State Brewing Co.  
+https://www.facebook.com/WolverineStateBrewingCo/  
