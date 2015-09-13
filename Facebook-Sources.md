@@ -84,3 +84,24 @@ https://www.facebook.com/melangebistro/
 
 Ann Arbor Poetry Slam  
 https://www.facebook.com/AnnArborPoetrySlam/  
+
+The 3rd Death Star  
+https://www.facebook.com/3rdDeathStar/  
+
+8 Ball Saloon  
+https://www.facebook.com/8BallSaloon/  
+
+Ann Arbor Farmers Market  
+https://www.facebook.com/a2market/  
+
+Washtenaw Food Hub  
+https://www.facebook.com/washtenawfoodhub/  
+
+Aventura  
+https://www.facebook.com/aventuraannarbor/  
+
+The City Of Ann Arbor  
+https://www.facebook.com/TheCityOfAnnArbor/  
+
+Matthaei Botanical Gardens and Nichols Arboretum  
+https://www.facebook.com/mbgna/  
