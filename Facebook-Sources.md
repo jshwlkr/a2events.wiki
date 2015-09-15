@@ -105,3 +105,21 @@ https://www.facebook.com/TheCityOfAnnArbor/
 
 Matthaei Botanical Gardens and Nichols Arboretum  
 https://www.facebook.com/mbgna/  
+
+Ann Arbor Art Fair  
+https://www.facebook.com/AnnArborArtFair/  
+
+Ann Arbor Restaurant Week  
+https://www.facebook.com/AnnArborRestaurantWeek/  
+
+Potawatomi Mountain Biking Association  
+https://www.facebook.com/potomba/ 
+
+Ann Arbor Bi Bim Bop  
+https://www.facebook.com/groups/2207503206/  
+
+Bike-in  
+https://www.facebook.com/bikeinannarbor/  
+
+Ann Arbor Bicycle Club  
+https://www.facebook.com/groups/135737162276/  
