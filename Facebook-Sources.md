@@ -123,3 +123,12 @@ https://www.facebook.com/bikeinannarbor/
 
 Ann Arbor Bicycle Club  
 https://www.facebook.com/groups/135737162276/  
+
+Zombie Walk A2  
+https://www.facebook.com/ZombieWalkA2/  
+
+The Heidelberg  
+https://www.facebook.com/HeidelbergAnnArbor/  
+
+HopCat  
+https://www.facebook.com/AnnArborHopCat/  
