@@ -132,3 +132,21 @@ https://www.facebook.com/HeidelbergAnnArbor/
 
 HopCat  
 https://www.facebook.com/AnnArborHopCat/  
+
+Jim Toy Community Center  
+https://www.facebook.com/jimtoycenter/  
+
+Maker Works  
+https://www.facebook.com/MakerWorx/  
+
+Ann Arbor Mini Maker Faire  
+https://www.facebook.com/a2minimakerfaire/  
+
+AHA! (All Hands Active)  
+https://www.facebook.com/pages/AHA-All-Hands-Active/300100514925  
+
+LA2M  
+https://www.facebook.com/LA2Marketing/  
+
+Nerd Nite Ann Arbor  
+https://www.facebook.com/NerdNiteAnnArbor/
