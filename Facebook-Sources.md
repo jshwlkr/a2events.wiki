@@ -149,4 +149,13 @@ LA2M
 https://www.facebook.com/LA2Marketing/  
 
 Nerd Nite Ann Arbor  
-https://www.facebook.com/NerdNiteAnnArbor/
+https://www.facebook.com/NerdNiteAnnArbor/  
+
+TEDxUofM  
+https://www.facebook.com/pages/TEDxUofM/  
+
+Entre-SLAM  
+https://www.facebook.com/entreslam/  
+
+GameStart School  
+https://www.facebook.com/gamestartschool/  
