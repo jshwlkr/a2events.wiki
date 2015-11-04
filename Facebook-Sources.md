@@ -159,3 +159,60 @@ https://www.facebook.com/entreslam/
 
 GameStart School  
 https://www.facebook.com/gamestartschool/  
+
+Workantile  
+https://www.facebook.com/workantile  
+
+TheRide  
+https://www.facebook.com/CatchTheRide/  
+ 
+Sweetwaters  
+https://www.facebook.com/sweetwaters/  
+
+NAP  
+https://www.facebook.com/ann.arbor.nap/  
+
+Main Street Area Association  
+https://www.facebook.com/MainStreetAnnArbor/  
+
+Carson's American Bistro  
+https://www.facebook.com/CarsonsRestaurant/  
+
+Babo  
+https://www.facebook.com/babomarket/  
+
+Aut Bar  
+https://www.facebook.com/pages/Aut-Bar/92410713099  
+
+Ann Arbor Civic Theater  
+https://www.facebook.com/annarborcivictheatre/  
+
+Leslie Science Center  
+https://www.facebook.com/lesliesnc/  
+
+Community Music School of Ann Arbor  
+https://www.facebook.com/AnnArbor.SPA/  
+
+Crazy Wisdom Bookstore and Tearoom  
+https://www.facebook.com/crazywisdombookstore/  
+
+The Ann Arbor Art Center  
+https://www.facebook.com/annarborartcenter/  
+
+The Yellow Barn  
+https://www.facebook.com/The-Yellow-Barn-37397685841/  
+
+The UnClub  
+https://www.facebook.com/UnClubShow/  
+
+Vinology Wine Bar and Restaurant  
+https://www.facebook.com/VinologyA2/  
+
+RUSH Nightclub  
+https://www.facebook.com/RUSHa2Nightclub/  
+
+Necto Nightclub  
+https://www.facebook.com/NectoNightclub/  
+
+LIVE  
+https://www.facebook.com/liveannarbor/  
